@@ -1,4 +1,4 @@
-##Habilidades
+## Habilidades
 * Volar [Despegar, Levitar, Desplazarse, Aterrizar]
 * Magia
 * Velocidad
